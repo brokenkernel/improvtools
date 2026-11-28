@@ -15,13 +15,13 @@ appsearch = "1.1.0"
 browser = "1.10.0"
 collectionJvm = "1.7.0"
 composeBom = "2026.11.01"
-composeDetektRulesVersion = "0.6.8"
+composeDetektRulesVersion = "0.6.10"
 composeUI = "1.13.0"
 config = "1.4.10"
 coreTest = "1.7.0"
 daggerVersion = "2.60.1"
 dependencyAnalysis = "3.21.0"
-detektVersion = "2.0.0-alpha.6"
+detektVersion = "2.0.0-alpha.7"
 dokka = "2.3.0"
 espressoCore = "3.7.0"
 espressoDevice = "1.1.0"
@@ -57,7 +57,7 @@ kotlinxSerialization = "1.13.0"
 kover = "0.9.11"
 ksp = "2.3.14"
 ktlint = "14.2.0"
-ktlintComposeVersion = "0.6.8"
+ktlintComposeVersion = "0.6.10"
 leakcanaryAndroid = "2.14"
 lifecycleVersion = "2.11.1"
 lintGradle = "1.0.0"
@@ -177,6 +177,8 @@ com-google-protobuf-protoc = { module = "com.google.protobuf:protoc", version.re
 composeDetektRules = { module = "io.nlopez.compose.rules:detekt", version.ref = "composeDetektRulesVersion" }
 config = { module = "com.typesafe:config", version.ref = "config" }
 dagger-hilt-core = { module = "com.google.dagger:hilt-core", version.ref = "hilt" }
+detekt-report-complexity = { module = "dev.detekt:detekt-report-complexity", version.ref = "detektVersion" }
+detekt-report-statistics = { module = "dev.detekt:detekt-report-statistics", version.ref = "detektVersion" }
 detektRulesLibraries = { module = "dev.detekt:detekt-rules-libraries", version.ref = "detektVersion" }
 extjwnl = { module = "net.sf.extjwnl:extjwnl", version.ref = "extjwnl" }
 extjwnl-data-wn31 = { module = "net.sf.extjwnl:extjwnl-data-wn31", version.ref = "extjwnlDataWn31" }
@@ -234,6 +236,8 @@ androidLintChecks = [
 ]
 detektLintPlugins = [
     "composeDetektRules",
+    "detekt-report-complexity",
+    "detekt-report-statistics",
     "detektRulesLibraries",
 ]
 # perf disabled because of

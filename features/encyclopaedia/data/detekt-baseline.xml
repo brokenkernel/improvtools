@@ -16,7 +16,6 @@
     <ID>MultilineRawStringIndentation:GamesDatum.kt:"""| |The audience is asked for a source of text. It may be a text message thread for example. |A normal scene ensues. |One actor must read ALL of their lines from the source of text. """</ID>
     <ID>MultilineRawStringIndentation:GamesDatum.kt:"""| |The audience is asked for line suggestions. A normal scene ensues. |Each actor will occasionally read a line from the suggestions. |It should avoided to reference that this line is a quote (e.g., avoid "as my Mom used to say ...") """</ID>
     <ID>MultilineRawStringIndentation:GamesDatumTag.kt:GamesDatumTag.MEDIUMFORM$"""A collection of scenes with a semi-coherent theme along a defined form or structure. | Sometimes also called &lt;i>longform&lt;/i> """</ID>
-    <ID>OutdatedDocumentation:GamesDataItem.kt:GamesDataItem</ID>
     <ID>StringLiteralDuplication:PeopleDatum.kt:"BATS Improv"</ID>
     <ID>StringLiteralDuplication:RawActionItemDataList.kt:RawActionItemDataList$"confuse"</ID>
   </CurrentIssues>

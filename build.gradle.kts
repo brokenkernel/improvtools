@@ -40,6 +40,7 @@ plugins {
 
 dependencies {
     detektPlugins(libs.bundles.detektLintPlugins)
+
     dokka(projects.app)
     dokka(projects.components)
     dokka(projects.features.buzzer)
@@ -50,8 +51,11 @@ dependencies {
     dokka(projects.features.suggestions.android)
     dokka(projects.features.suggestions.data)
     dokka(projects.features.debug)
+
     dokkaPlugin(libs.android.documentation.plugin)
+
     dokkaHtmlPlugin(libs.kotlin.as1.java.plugin)
+
     dokkaPlugin(libs.mathjax.plugin)
 }
 
