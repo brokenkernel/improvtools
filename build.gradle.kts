@@ -39,8 +39,7 @@ plugins {
 }
 
 dependencies {
-    detektPlugins(libs.composeDetektRules)
-    detektPlugins(libs.detektRulesLibraries)
+    detektPlugins(libs.bundles.detektLintPlugins)
     dokka(projects.app)
     dokka(projects.components)
     dokka(projects.features.buzzer)

@@ -93,8 +93,7 @@ dependencies {
     androidTestImplementation(libs.androidx.monitor)
     androidTestImplementation(libs.junit)
 
-    detektPlugins(libs.composeDetektRules)
-    detektPlugins(libs.detektRulesLibraries)
+    detektPlugins(libs.bundles.detektLintPlugins)
 
     ktlintRuleset(libs.ktlintCompose)
 

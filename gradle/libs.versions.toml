@@ -233,6 +233,10 @@ firebase = [
     "com-google-firebase-crashlytics",
     "com-google-firebase-firebasePerf",
 ]
+detektLintPlugins = [
+    "composeDetektRules",
+    "detektRulesLibraries",
+]
 
 [plugins]
 aboutLibraries = { id = "com.mikepenz.aboutlibraries.plugin", version.ref = "aboutLibraries" }

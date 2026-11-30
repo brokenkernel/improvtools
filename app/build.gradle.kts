@@ -287,8 +287,7 @@ dependencies {
     androidTestRuntimeOnly(libs.androidx.test.core)
     androidTestRuntimeOnly(libs.leakcanary.android.instrumentation)
 
-    detektPlugins(libs.composeDetektRules)
-    detektPlugins(libs.detektRulesLibraries)
+    detektPlugins(libs.bundles.detektLintPlugins)
 
     dokkaPlugin(libs.android.documentation.plugin)
     dokkaPlugin(libs.mathjax.plugin)

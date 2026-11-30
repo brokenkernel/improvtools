@@ -40,8 +40,7 @@ dependencies {
 
     runtimeOnly(libs.extjwnl.data.wn31)
 
-    detektPlugins(libs.composeDetektRules)
-    detektPlugins(libs.detektRulesLibraries)
+    detektPlugins(libs.bundles.detektLintPlugins)
 
     ktlintRuleset(libs.ktlintCompose)
 }

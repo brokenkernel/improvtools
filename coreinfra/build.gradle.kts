@@ -112,8 +112,7 @@ dependencies {
     androidTestRuntimeOnly(libs.androidx.runner)
     androidTestRuntimeOnly(libs.kotlinx.coroutines.test)
 
-    detektPlugins(libs.composeDetektRules)
-    detektPlugins(libs.detektRulesLibraries)
+    detektPlugins(libs.bundles.detektLintPlugins)
 
     ksp(libs.androidx.appsearch.compiler)
     ksp(libs.androidx.lifecycle.compiler)

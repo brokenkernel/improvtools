@@ -29,8 +29,7 @@ dependencies {
 
     implementation(enforcedPlatform(libs.kotlin.bom))
 
-    detektPlugins(libs.composeDetektRules)
-    detektPlugins(libs.detektRulesLibraries)
+    detektPlugins(libs.bundles.detektLintPlugins)
 }
 
 ksp {

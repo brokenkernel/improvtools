@@ -137,8 +137,7 @@ dependencies {
     androidTestRuntimeOnly(libs.androidx.test.core)
     androidTestRuntimeOnly(libs.leakcanary.android.instrumentation)
 
-    detektPlugins(libs.composeDetektRules)
-    detektPlugins(libs.detektRulesLibraries)
+    detektPlugins(libs.bundles.detektLintPlugins)
 
     ksp(libs.hilt.compiler)
     ksp(libs.kotlin.metadata.jvm)
