@@ -226,16 +226,22 @@ tools-fastlane-screengrab = { module = "tools.fastlane:screengrab", version.ref 
 ui-tooling = { module = "androidx.compose.ui:ui-tooling", version.ref = "uiTooling" }
 
 [bundles]
+androidLintChecks = [
+    "android-securityLint",
+    "androidx-lint-gradle",
+    "slack-lint-checks",
+    "slack-lint-checks-compose",
+]
+detektLintPlugins = [
+    "composeDetektRules",
+    "detektRulesLibraries",
+]
 # perf disabled because of
 # issues with prod , "com-google-firebase-firebasePerf"
 firebase = [
     "com-google-firebase-analytics",
     "com-google-firebase-crashlytics",
     "com-google-firebase-firebasePerf",
-]
-detektLintPlugins = [
-    "composeDetektRules",
-    "detektRulesLibraries",
 ]
 
 [plugins]
