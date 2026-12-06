@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<issues format="6" by="lint 9.5.2" type="baseline" client="gradle" dependencies="true" name="AGP (9.5.2)" variant="all" version="9.5.2">
+<issues format="6" by="lint 9.5.3" type="baseline" client="gradle" dependencies="true" name="AGP (9.5.3)" variant="all" version="9.5.3">
 
     <issue
         id="MissingClass"
@@ -21,6 +21,17 @@
             file="src/debug/AndroidManifest.xml"
             line="22"
             column="33"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.compose.foundation:foundation-layout than 1.13.0 is available: 1.13.1"
+        errorLine1="foundationLayout = &quot;1.13.0&quot;"
+        errorLine2="                   ~~~~~~~~">
+        <location
+            file="../gradle/libs.versions.toml"
+            line="36"
+            column="20"/>
     </issue>
 
     <issue
