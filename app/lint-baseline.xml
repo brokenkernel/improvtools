@@ -24,94 +24,6 @@
     </issue>
 
     <issue
-        id="AndroidGradlePluginVersion"
-        message="A newer version of Gradle than 9.9.3 is available: 9.9.4"
-        errorLine1="distributionUrl=https\://services.gradle.org/distributions/gradle-9.9.3-all.zip"
-        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
-        <location
-            file="../gradle/wrapper/gradle-wrapper.properties"
-            line="3"
-            column="17"/>
-    </issue>
-
-    <issue
-        id="GradleDependency"
-        message="A newer version of com.google.firebase:firebase-bom than 35.2.0 is available: 35.3.0"
-        errorLine1="firebaseBom = &quot;35.2.0&quot;"
-        errorLine2="              ~~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="31"
-            column="15"/>
-    </issue>
-
-    <issue
-        id="GradleDependency"
-        message="A newer version of com.google.firebase:firebase-crashlytics than 21.1.0 is available: 21.1.1"
-        errorLine1="firebaseCrashlytics = &quot;21.1.0&quot;"
-        errorLine2="                      ~~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="32"
-            column="23"/>
-    </issue>
-
-    <issue
-        id="GradleDependency"
-        message="A newer version of com.google.firebase:firebase-perf than 23.0.1 is available: 23.0.2"
-        errorLine1="firebasePerf = &quot;23.0.1&quot;"
-        errorLine2="               ~~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="34"
-            column="16"/>
-    </issue>
-
-    <issue
-        id="GradleDependency"
-        message="A newer version of androidx.compose.foundation:foundation-layout than 1.13.0 is available: 1.13.1"
-        errorLine1="foundationLayout = &quot;1.13.0&quot;"
-        errorLine2="                   ~~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="36"
-            column="20"/>
-    </issue>
-
-    <issue
-        id="NewerVersionAvailable"
-        message="A newer version of org.jetbrains.dokka:android-documentation-plugin than 2.3.0 is available: 2.3.1"
-        errorLine1="androidDocumentationPlugin = &quot;2.3.0&quot;"
-        errorLine2="                             ~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="6"
-            column="30"/>
-    </issue>
-
-    <issue
-        id="NewerVersionAvailable"
-        message="A newer version of org.jetbrains.dokka:kotlin-as-java-plugin than 2.3.0 is available: 2.3.1"
-        errorLine1="androidDocumentationPlugin = &quot;2.3.0&quot;"
-        errorLine2="                             ~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="6"
-            column="30"/>
-    </issue>
-
-    <issue
-        id="NewerVersionAvailable"
-        message="A newer version of org.jetbrains.dokka:mathjax-plugin than 2.3.0 is available: 2.3.1"
-        errorLine1="androidDocumentationPlugin = &quot;2.3.0&quot;"
-        errorLine2="                             ~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="6"
-            column="30"/>
-    </issue>
-
-    <issue
         id="NewerVersionAvailable"
         message="A newer version of com.google.protobuf:protobuf-javalite than 4.36.2 is available: 4.37.0"
         errorLine1="protoc = &quot;4.36.2&quot;"
@@ -131,17 +43,6 @@
             file="../gradle/libs.versions.toml"
             line="72"
             column="10"/>
-    </issue>
-
-    <issue
-        id="NewerVersionAvailable"
-        message="A newer version of net.engawapg.lib:zoomable than 2.16.0 is available: 2.17.0"
-        errorLine1="zoomable = &quot;2.16.0&quot;"
-        errorLine2="           ~~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="89"
-            column="12"/>
     </issue>
 
     <issue
