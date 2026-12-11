@@ -24,28 +24,6 @@
     </issue>
 
     <issue
-        id="NewerVersionAvailable"
-        message="A newer version of com.google.protobuf:protobuf-javalite than 4.36.2 is available: 4.37.0"
-        errorLine1="protoc = &quot;4.36.2&quot;"
-        errorLine2="         ~~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="72"
-            column="10"/>
-    </issue>
-
-    <issue
-        id="NewerVersionAvailable"
-        message="A newer version of com.google.protobuf:protoc than 4.36.2 is available: 4.37.0"
-        errorLine1="protoc = &quot;4.36.2&quot;"
-        errorLine2="         ~~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="72"
-            column="10"/>
-    </issue>
-
-    <issue
         id="PrivateResource"
         message="Overriding `@drawable/arrow_back_24dp_1f1f1f_fill0_wght400_grad0_opsz24` which is marked as private in ImprovTools.features.encyclopaedia:android:unspecified. If deliberate, use tools:override=&quot;true&quot;, otherwise pick a different name.">
         <location
