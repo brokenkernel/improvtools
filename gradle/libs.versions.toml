@@ -86,7 +86,7 @@ versionCatalogUpdate = "1.1.2"
 viewModelCompose = "2.11.1"
 window = "1.5.1"
 workRuntime = "2.12.0"
-zoomable = "2.16.0"
+zoomable = "2.17.0"
 
 [libraries]
 aboutlibraries-compose-m3 = { module = "com.mikepenz:aboutlibraries-compose-m3", version.ref = "aboutLibraries" }
