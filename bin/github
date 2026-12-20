@@ -1,0 +1,2 @@
+#!/usr/bin/env zsh
+zizmor --strict-collection --persona=pedantic --render-links=auto --show-audit-urls=auto "$@" .github

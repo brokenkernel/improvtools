@@ -34,6 +34,7 @@ jobs:
         with:
           submodules: true  # Fetch Hugo themes (true OR recursive)
           fetch-depth: 0    # Fetch all history for .GitInfo and .Lastmod
+          persist-credentials: false
 
       - name: Configure GitHub Pages
         id: pages
@@ -95,12 +96,13 @@ jobs:
           # For maximum backward compatibility with Hugo modules
           HUGO_ENVIRONMENT: production
           HUGO_ENV: production
+          STEPS_PAGES_OUTPUTS_BASE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
           cd docs
           npm clean-install
           hugo \
             --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
+            --baseURL "${STEPS_PAGES_OUTPUTS_BASE_URL}/"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5.0.0
